@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+<img src="https://picsum.photos/200" onclick="big(this)">
+<br>
+<img id="bigImg" width="300">
+
+<script>
+function big(i){
+  bigImg.src=i.src;
+}
+</script>
+</body>
+</html>
